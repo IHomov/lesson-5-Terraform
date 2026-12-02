@@ -1,0 +1,17 @@
+# Локальні директорії та файли стану Terraform
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+crash.log
+*.tfvars
+*.tfvars.json
+
+# Секрети та локальні файли ключів
+.env
+.env.*
+*.pem
+*credentials*
+*secret*
+aws_access_key*
+aws_secret_key*
